@@ -1,0 +1,9 @@
+{
+  "name": "penny-karaoke-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "raw-body": "^2.5.2"
+  }
+}
